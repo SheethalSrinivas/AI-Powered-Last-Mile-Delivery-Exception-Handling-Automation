@@ -1729,3 +1729,4 @@ print(detail_df.to_string(index=False))
 # Suppress non-critical warnings for cleaner output
 import warnings
 warnings.filterwarnings("ignore")
+...
